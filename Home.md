@@ -44,8 +44,9 @@ There are several different Pitch estimator algorithms. They are based in differ
 
 
 There are also libraries for other programming languages as C++ but for simplicity we are going to focus just on Python.
-Library to manage music files (Read and Write): soundfile https://pysoundfile.readthedocs.io/en/latest/
-Found a similar application that works instead of with a recording with a score written in CapellaXML. This application runs on windows and can be found in https://shop.software-partners.co.uk/capella-music-software/ 
+### Other Libraries and applications 
+* Library to manage music files (Read and Write): soundfile https://pysoundfile.readthedocs.io/en/latest/
+* Found a similar application that works instead of with a recording with a score written in CapellaXML. This application runs on windows and can be found in https://shop.software-partners.co.uk/capella-music-software/ 
 
 ## Tooling
 As a code editor I am going to use Visual Studio code as it is a free tool available in several platforms that can manage code for almost every language in the market.
