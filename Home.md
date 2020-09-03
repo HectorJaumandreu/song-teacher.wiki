@@ -37,10 +37,10 @@ Find, install, and publish Python packages: http://pypi.org/
 
 ## Pitch estimators
 There are several different Pitch estimator algorithms. They are based in different mathematical methods and others in AI.
-Halcyon https://github.com/Mak-Sim/Halcyon 
-crepe https://pypi.org/project/crepe/ 
-pypYIN: Pitch and note tracking in monophonic (a cappella) audio (Check this if it improves for the domain of the problem as the idea is to help a cappella singers. https://github.com/georgid/pypYIN 
-predominantmelodymakam https://github.com/sertansenturk/predominantmelodymakam 
+* Halcyon https://github.com/Mak-Sim/Halcyon 
+* crepe https://pypi.org/project/crepe/ 
+* pypYIN: Pitch and note tracking in monophonic (a cappella) audio (Check this if it improves for the domain of the problem as the idea is to help a cappella singers. https://github.com/georgid/pypYIN 
+* predominantmelodymakam https://github.com/sertansenturk/predominantmelodymakam 
 
 
 There are also libraries for other programming languages as C++ but for simplicity we are going to focus just on Python.
