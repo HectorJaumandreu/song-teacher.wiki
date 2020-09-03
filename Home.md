@@ -1,3 +1,5 @@
+This is a personal project and is under development. Please feel free to comment and contact if you think you can help to develop this idea.
+
 # Song Teacher app
 * Learn your acapella part on the go!
 ## Introduction
