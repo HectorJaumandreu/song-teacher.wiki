@@ -29,7 +29,7 @@ The plan is to use a very simple comparison against the learning tracks but as a
 ### Some libraries I have found to start with:
 Find, install, and publish Python packages: http://pypi.org/
 * Pith Tracker: crepe https://pypi.org/project/crepe/ 
-* Full music library including pitch detection, notation, music library, etc: Music21 https://pypi.org/project/music21/  Including full documentation in mit.edu website: http://web.mit.edu/music21/ 
+* Full music library including pitch conversion, notation, music library, etc: Music21 https://pypi.org/project/music21/  Including full documentation in mit.edu website: http://web.mit.edu/music21/ 
 * Easy start examples with music21 and py.game : https://www.makeartwithpython.com/blog/vocal-range-python-music21/ 
 * Pitch detection and audio capabilities: aubio https://pypi.org/project/aubio/ 
 * Bindings for PortAudio v19, the cross-platform audio input/output stream library. PyAudio https://pypi.org/project/PyAudio/ 
